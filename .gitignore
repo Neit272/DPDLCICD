@@ -1,4 +1,13 @@
-*.jsonl
-*.json
-*.pt
-*.h5
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+logs/*.log
+models/checkpoint/*.h5
+models/checkpoint/*.keras
+.DS_Store
